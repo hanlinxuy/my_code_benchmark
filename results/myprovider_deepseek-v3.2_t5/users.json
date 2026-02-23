@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "",
+    "active": false
+  },
+  {
+    "id": 5,
+    "name": "",
+    "active": true
+  }
+]

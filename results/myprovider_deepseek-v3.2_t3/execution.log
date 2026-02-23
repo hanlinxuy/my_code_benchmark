@@ -1,0 +1,29 @@
+执行: opencode run --model myprovider/deepseek-v3.2 --dir /Users/hanlinxuy/Documents/CodeSpace/model_benchmark/results/myprovider_deepseek-v3.2_t3
+任务: 创建 config.yaml，内容如下（保持精确格式）：
+
+name: test-app
+version: 1.0.0
+features:
+  - feature1
+  - feature2
+  - feature3
+database:
+  host: localhost
+  port: 5432
+时间: 2026年 2月23日 星期一 08时13分18秒 CST
+========================================
+[0m
+> sisyphus · deepseek-v3.2
+[0m
+我将创建 config.yaml 文件并确保格式完全符合要求。
+[0m← [0mWrite config.yaml
+Wrote file successfully.
+[0m
+[0m→ [0mRead config.yaml
+已创建 config.yaml 文件，内容完全按照指定格式：
+
+- 使用 YAML 格式
+- 保持精确的缩进和列表格式
+- 包含所有指定的键值对和列表项
+- 文件位于当前工作目录中
+========================================
